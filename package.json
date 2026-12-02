@@ -1,0 +1,27 @@
+{
+  "name": "ai-story-video-studio",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev -H 127.0.0.1 -p 5173",
+    "build": "next build",
+    "start": "next start -H 127.0.0.1 -p 5173",
+    "typecheck": "tsc --noEmit",
+    "dev:vite": "vite --host 127.0.0.1"
+  },
+  "dependencies": {
+    "lucide-react": "1.59.0",
+    "next": "16.4.6",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.6",
+    "@types/react": "19.3.0",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.1.2",
+    "typescript": "7.0.2",
+    "vite": "8.3.4"
+  }
+}

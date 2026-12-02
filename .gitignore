@@ -1,0 +1,25 @@
+# Dependencies and builds
+node_modules/
+.next/
+next-env.d.ts
+dist/
+out/
+coverage/
+*.tsbuildinfo
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Old Vite leftovers and a backup of an earlier repo
+.vite/
+.git.frontend-backup/
+
+# Logs and editor/OS metadata
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+.DS_Store
+Thumbs.db

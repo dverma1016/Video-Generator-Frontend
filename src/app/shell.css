@@ -1,0 +1,4 @@
+/* The sidebar links are <a> now (real routes), so they must look exactly like the old buttons. */
+a.nav-item {
+  text-decoration: none;
+}
